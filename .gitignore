@@ -1,0 +1,15 @@
+﻿# Node/npm
+node_modules/
+# Build
+dist/
+# editor
+.vscode/
+.DS_Store
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+# env
+.env*
